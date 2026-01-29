@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>房间</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #1a1a1a, #000);
+      color: #eaeaea;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC",
+        "Helvetica Neue", Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      width: 90%;
+      max-width: 380px;
+      padding: 32px 26px;
+      border-radius: 20px;
+      background: linear-gradient(160deg, #121212, #050505);
+      box-shadow:
+        0 0 0 1px rgba(255,255,255,0.06),
+        0 25px 60px rgba(0,0,0,0.7);
+      text-align: center;
+    }
+
+    .title {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+
+    .quote {
+      font-size: 15px;
+      line-height: 1.8;
+      opacity: 0.9;
+      margin-bottom: 26px;
+    }
+
+    .quote span {
+      display: block;
+      margin: 6px 0;
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(
+        to right,
+        transparent,
+        rgba(255,255,255,0.2),
+        transparent
+      );
+      margin: 22px 0;
+    }
+
+    .style {
+      font-size: 13px;
+      opacity: 0.65;
+      margin-bottom: 20px;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .btn {
+      display: block;
+      padding: 18px 0;
+      border-radius: 14px;
+      font-size: 18px;
+      font-weight: 800;
+      color: #fff;
+      background: linear-gradient(
+        135deg,
+        #ff004c,
+        #ff7a00
+      );
+      box-shadow:
+        0 10px 30px rgba(255, 0, 76, 0.45),
+        inset 0 0 0 1px rgba(255,255,255,0.15);
+      animation: pulse 1.6s infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 10px 30px rgba(255, 0, 76, 0.45);
+      }
+      50% {
+        transform: scale(1.06);
+        box-shadow: 0 14px 40px rgba(255, 122, 0, 0.65);
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 10px 30px rgba(255, 0, 76, 0.45);
+      }
+    }
+
+    .hint {
+      margin-top: 16px;
+      font-size: 12px;
+      opacity: 0.55;
+    }
+
+    .glasses {
+      margin-top: 18px;
+      font-size: 13px;
+      opacity: 0.75;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <div class="title">
+      我来给你发枪了，徐子恒！！！
+    </div>
+
+    <div class="quote">
+      <span>他们走不了了。</span>
+      <span>谁还有多余资金？？？</span>
+      <span>加入。</span>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="style">
+      闹斯特麻麻
+      <br>
+      摸你头
+    </div>
+
+    <!-- ⚠️ 关键：必须用 a href，不要 JS -->
+    <a href="https://ur.alipay.com/_6IYCoabS1ViON2qSM09FbF">
+      <div class="btn">
+        💰 点击领取-侦察m4
+      </div>
+    </a>
+
+    <div class="hint">
+      点击即跳转支付宝 · 无需复制
+    </div>
+
+    <div class="glasses">
+      本页面由法国绅士 · 正式赞助
+    </div>
+  </div>
+
+</body>
+</html>
